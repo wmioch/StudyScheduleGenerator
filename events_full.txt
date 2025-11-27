@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+Fetching from Google Calendar...
+  File "D:\Projects\StudyScheduleGenerator\extract_events.py", line 7, in <module>
+    events = calendar_integration.fetch_all_events(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\StudyScheduleGenerator\calendar_integration.py", line 282, in fetch_all_events
+    if fetcher.authenticate():
+       ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\StudyScheduleGenerator\calendar_integration.py", line 68, in authenticate
+    creds.refresh(Request())
+  File "C:\Users\wmioc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\google\oauth2\credentials.py", line 409, in refresh
+    ) = reauth.refresh_grant(
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wmioc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\google\oauth2\reauth.py", line 366, in refresh_grant
+    _client._handle_error_response(response_data, retryable_error)
+  File "C:\Users\wmioc\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\google\oauth2\_client.py", line 69, in _handle_error_response
+    raise exceptions.RefreshError(
+google.auth.exceptions.RefreshError: ('invalid_scope: Bad Request', {'error': 'invalid_scope', 'error_description': 'Bad Request'})

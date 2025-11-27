@@ -1,0 +1,21 @@
+Topic Type,Topic Name,Session Date,Video Name,PreStudy Completed,Main Session Completed,R1 Revision Completed,R2 Revision Completed
+# INSTRUCTIONS:,Fill in Y or N for each component.,"PreStudy = pre-study phase, Main = live/teaching/video session,","R1 = first revision (7-10 days after), R2 = second revision.",Only mark Main/R1/R2 if that component was scheduled.,"Once filled, load with: --completion-manifest topic_completion_checklist.csv",,
+--- Foundational ---,,,,,,,
+Foundational,Resuscitation and Intubation,,,Y,Y,Y,N
+Foundational,Toxicology,,,N,N,N,N
+--- Live ACE ---,,,,,,,
+Live ACE,Respiratory,30/11/25,,Y,Y,N,N
+Live ACE,Cardiology,04/12/25,,Y,Y,N,N
+Live ACE,First Nations Health,08/12/25,,N,N,N,N
+Live ACE,Resuscitation and Shock,14/12/25,,N,N,N,N
+Live ACE,Geriatrics,07/01/26,,N,N,N,N
+Live ACE,Paediatrics,21/01/26,,N,N,N,N
+Live ACE,Obstetrics and Gynaecology,28/01/26,,N,N,N,N
+Live ACE,Immunology,02/02/26,,N,N,N,N
+--- Wednesday Teaching ---,,,,,,,
+Wednesday Teaching,ENT,26/11/25,,N,Y,N,N
+Wednesday Teaching,Rheumatology/Dermatology,03/12/25,,N,N,N,N
+Wednesday Teaching,Renal,10/12/25,,N,N,N,N
+Wednesday Teaching,General Surgery,21/01/26,,N,N,N,N
+
+

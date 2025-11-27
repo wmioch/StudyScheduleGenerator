@@ -1,0 +1,388 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:Deputy.com 830cdc31eb6e853f1209b3f49b8468461bb33253
+METHOD:PUBLISH
+X-WR-CALNAME;LANGUAGE=en:Deputy Calendar for William Mioch
+X-WR-CALDESC;LANGUAGE=en:Deputy Calendar for William Mioch
+X-WR-TIMEZONE;LANGUAGE=en:Australia/Melbourne
+X-ORIGINAL-URL;LANGUAGE=en:https://ed91b730125741.au.deputy.com
+BEGIN:VTIMEZONE
+TZID:Australia/Melbourne
+X-LIC-LOCATION;LANGUAGE=en:Australia/Melbourne
+BEGIN:STANDARD
+DTSTART:20250406T020000
+TZOFFSETFROM:+1100
+TZOFFSETTO:+1000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=4
+TZNAME;LANGUAGE=en:AEST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20251005T030000
+TZOFFSETFROM:+1000
+TZOFFSETTO:+1100
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=10
+TZNAME;LANGUAGE=en:AEDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-49221
+DTSTAMP:20251117T224702Z
+COMMENT:
+CREATED:20250409T114843Z
+DESCRIPTION;LANGUAGE=en:Breaks: \n\nOpen in Deputy: https://m.dpty.me/?link
+ =https://once.deputy.com/my/shift/49221?deputy_business%3Ded91b730125741.a
+ u.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roster/record/49221
+ &apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&ius=deputy&utm_s
+ ource=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20251025T153000
+DTEND;TZID=Australia/Melbourne:20251025T233000
+LOCATION;LANGUAGE=en:525 McClelland Dr\, Frankston VIC 3199\n
+SUMMARY;LANGUAGE=en:[PPH] Reg/CMO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Reg/CMO starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-49229
+DTSTAMP:20251117T224702Z
+COMMENT:
+CREATED:20250409T114844Z
+DESCRIPTION;LANGUAGE=en:Breaks: \n\nOpen in Deputy: https://m.dpty.me/?link
+ =https://once.deputy.com/my/shift/49229?deputy_business%3Ded91b730125741.a
+ u.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roster/record/49229
+ &apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&ius=deputy&utm_s
+ ource=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20251026T153000
+DTEND;TZID=Australia/Melbourne:20251026T233000
+LOCATION;LANGUAGE=en:525 McClelland Dr\, Frankston VIC 3199\n
+SUMMARY;LANGUAGE=en:[PPH] Reg/CMO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Reg/CMO starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-49250
+DTSTAMP:20251117T224702Z
+COMMENT;LANGUAGE=en;X-COMMENT-PARAMKEY1=x-comment-paramvalue1;X-COMMENT-PAR
+ AMKEY2=x-comment-paramvalue2:AW off
+CREATED:20250409T114913Z
+DESCRIPTION;LANGUAGE=en:AW offBreaks: \n\nOpen in Deputy: https://m.dpty.me
+ /?link=https://once.deputy.com/my/shift/49250?deputy_business%3Ded91b73012
+ 5741.au.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roster/record
+ /49250&apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&ius=deputy
+ &utm_source=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20251029T080000
+DTEND;TZID=Australia/Melbourne:20251029T160000
+LOCATION;LANGUAGE=en:525 McClelland Dr\, Frankston VIC 3199\n
+SUMMARY;LANGUAGE=en:[PPH] Reg/CMO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Reg/CMO starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-49259
+DTSTAMP:20251117T224702Z
+COMMENT;LANGUAGE=en;X-COMMENT-PARAMKEY1=x-comment-paramvalue1;X-COMMENT-PAR
+ AMKEY2=x-comment-paramvalue2:SNS MS off
+CREATED:20250409T114913Z
+DESCRIPTION;LANGUAGE=en:SNS MS offBreaks: \n\nOpen in Deputy: https://m.dpt
+ y.me/?link=https://once.deputy.com/my/shift/49259?deputy_business%3Ded91b7
+ 30125741.au.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roster/re
+ cord/49259&apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&ius=de
+ puty&utm_source=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20251030T080000
+DTEND;TZID=Australia/Melbourne:20251030T160000
+LOCATION;LANGUAGE=en:525 McClelland Dr\, Frankston VIC 3199\n
+SUMMARY;LANGUAGE=en:[PPH] Reg/CMO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Reg/CMO starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-50188
+DTSTAMP:20251117T224702Z
+COMMENT:
+CREATED:20250625T131324Z
+DESCRIPTION;LANGUAGE=en:Breaks: \n\nOpen in Deputy: https://m.dpty.me/?link
+ =https://once.deputy.com/my/shift/50188?deputy_business%3Ded91b730125741.a
+ u.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roster/record/50188
+ &apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&ius=deputy&utm_s
+ ource=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20251124T153000
+DTEND;TZID=Australia/Melbourne:20251124T233000
+LOCATION;LANGUAGE=en:525 McClelland Dr\, Frankston VIC 3199\n
+SUMMARY;LANGUAGE=en:[PPH] Reg/CMO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Reg/CMO starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-50219
+DTSTAMP:20251117T224702Z
+COMMENT:
+CREATED:20250625T131325Z
+DESCRIPTION;LANGUAGE=en:Breaks: \n\nOpen in Deputy: https://m.dpty.me/?link
+ =https://once.deputy.com/my/shift/50219?deputy_business%3Ded91b730125741.a
+ u.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roster/record/50219
+ &apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&ius=deputy&utm_s
+ ource=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20251128T120000
+DTEND;TZID=Australia/Melbourne:20251128T200000
+LOCATION;LANGUAGE=en:525 McClelland Dr\, Frankston VIC 3199\n
+SUMMARY;LANGUAGE=en:[PPH] Reg/CMO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Reg/CMO starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-50315
+DTSTAMP:20251117T224702Z
+COMMENT:
+CREATED:20250625T131344Z
+DESCRIPTION;LANGUAGE=en:Breaks: \n\nOpen in Deputy: https://m.dpty.me/?link
+ =https://once.deputy.com/my/shift/50315?deputy_business%3Ded91b730125741.a
+ u.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roster/record/50315
+ &apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&ius=deputy&utm_s
+ ource=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20251210T080000
+DTEND;TZID=Australia/Melbourne:20251210T160000
+LOCATION;LANGUAGE=en:525 McClelland Dr\, Frankston VIC 3199\n
+SUMMARY;LANGUAGE=en:[PPH] Reg/CMO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Reg/CMO starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-50366
+DTSTAMP:20251117T224702Z
+COMMENT:
+CREATED:20250625T131354Z
+DESCRIPTION;LANGUAGE=en:Breaks: \n\nOpen in Deputy: https://m.dpty.me/?link
+ =https://once.deputy.com/my/shift/50366?deputy_business%3Ded91b730125741.a
+ u.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roster/record/50366
+ &apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&ius=deputy&utm_s
+ ource=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20251216T120000
+DTEND;TZID=Australia/Melbourne:20251216T200000
+LOCATION;LANGUAGE=en:525 McClelland Dr\, Frankston VIC 3199\n
+SUMMARY;LANGUAGE=en:[PPH] Reg/CMO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Reg/CMO starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-50371
+DTSTAMP:20251117T224702Z
+COMMENT:
+CREATED:20250625T131354Z
+DESCRIPTION;LANGUAGE=en:Breaks: \n\nOpen in Deputy: https://m.dpty.me/?link
+ =https://once.deputy.com/my/shift/50371?deputy_business%3Ded91b730125741.a
+ u.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roster/record/50371
+ &apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&ius=deputy&utm_s
+ ource=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20251217T080000
+DTEND;TZID=Australia/Melbourne:20251217T160000
+LOCATION;LANGUAGE=en:525 McClelland Dr\, Frankston VIC 3199\n
+SUMMARY;LANGUAGE=en:[PPH] Reg/CMO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Reg/CMO starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-50398
+DTSTAMP:20251117T224702Z
+COMMENT:
+CREATED:20250625T131354Z
+DESCRIPTION;LANGUAGE=en:Breaks: \n\nOpen in Deputy: https://m.dpty.me/?link
+ =https://once.deputy.com/my/shift/50398?deputy_business%3Ded91b730125741.a
+ u.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roster/record/50398
+ &apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&ius=deputy&utm_s
+ ource=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20251220T120000
+DTEND;TZID=Australia/Melbourne:20251220T200000
+LOCATION;LANGUAGE=en:525 McClelland Dr\, Frankston VIC 3199\n
+SUMMARY;LANGUAGE=en:[PPH] Reg/CMO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Reg/CMO starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-50416
+DTSTAMP:20251117T224702Z
+COMMENT:
+CREATED:20250625T131407Z
+DESCRIPTION;LANGUAGE=en:Breaks: \n\nOpen in Deputy: https://m.dpty.me/?link
+ =https://once.deputy.com/my/shift/50416?deputy_business%3Ded91b730125741.a
+ u.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roster/record/50416
+ &apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&ius=deputy&utm_s
+ ource=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20251222T153000
+DTEND;TZID=Australia/Melbourne:20251222T233000
+LOCATION;LANGUAGE=en:525 McClelland Dr\, Frankston VIC 3199\n
+SUMMARY;LANGUAGE=en:[PPH] Reg/CMO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Reg/CMO starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-50502
+DTSTAMP:20251117T224702Z
+COMMENT;LANGUAGE=en;X-COMMENT-PARAMKEY1=x-comment-paramvalue1;X-COMMENT-PAR
+ AMKEY2=x-comment-paramvalue2:YL A/L
+CREATED:20250625T131427Z
+DESCRIPTION;LANGUAGE=en:YL A/LBreaks: \n\nOpen in Deputy: https://m.dpty.me
+ /?link=https://once.deputy.com/my/shift/50502?deputy_business%3Ded91b73012
+ 5741.au.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roster/record
+ /50502&apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&ius=deputy
+ &utm_source=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20251227T230000
+DTEND;TZID=Australia/Melbourne:20251228T083000
+LOCATION;LANGUAGE=en:Blanton Dr\, Mulgrave VIC 3170\n
+SUMMARY;LANGUAGE=en:[MPH] Night
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Night starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-50745
+DTSTAMP:20251117T224702Z
+COMMENT;LANGUAGE=en;X-COMMENT-PARAMKEY1=x-comment-paramvalue1;X-COMMENT-PAR
+ AMKEY2=x-comment-paramvalue2:AT move to I/C
+CREATED:20250708T201300Z
+DESCRIPTION;LANGUAGE=en:AT move to I/CBreaks: \n\nOpen in Deputy: https://m
+ .dpty.me/?link=https://once.deputy.com/my/shift/50745?deputy_business%3Ded
+ 91b730125741.au.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roste
+ r/record/50745&apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&iu
+ s=deputy&utm_source=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20251231T173000
+DTEND;TZID=Australia/Melbourne:20251231T230000
+LOCATION;LANGUAGE=en:Blanton Dr\, Mulgrave VIC 3170\n
+SUMMARY;LANGUAGE=en:[MPH] Reg/CMO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Reg/CMO starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-51047
+DTSTAMP:20251117T224702Z
+COMMENT:
+CREATED:20250708T201456Z
+DESCRIPTION;LANGUAGE=en:Breaks: \n\nOpen in Deputy: https://m.dpty.me/?link
+ =https://once.deputy.com/my/shift/51047?deputy_business%3Ded91b730125741.a
+ u.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roster/record/51047
+ &apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&ius=deputy&utm_s
+ ource=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20260112T153000
+DTEND;TZID=Australia/Melbourne:20260112T233000
+LOCATION;LANGUAGE=en:525 McClelland Dr\, Frankston VIC 3199\n
+SUMMARY;LANGUAGE=en:[PPH] Reg/CMO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Reg/CMO starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-51059
+DTSTAMP:20251117T224702Z
+COMMENT:
+CREATED:20250708T201456Z
+DESCRIPTION;LANGUAGE=en:Breaks: \n\nOpen in Deputy: https://m.dpty.me/?link
+ =https://once.deputy.com/my/shift/51059?deputy_business%3Ded91b730125741.a
+ u.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roster/record/51059
+ &apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&ius=deputy&utm_s
+ ource=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20260114T080000
+DTEND;TZID=Australia/Melbourne:20260114T160000
+LOCATION;LANGUAGE=en:525 McClelland Dr\, Frankston VIC 3199\n
+SUMMARY;LANGUAGE=en:[PPH] Reg/CMO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Reg/CMO starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-51136
+DTSTAMP:20251117T224702Z
+COMMENT:
+CREATED:20250708T201514Z
+DESCRIPTION;LANGUAGE=en:Breaks: \n\nOpen in Deputy: https://m.dpty.me/?link
+ =https://once.deputy.com/my/shift/51136?deputy_business%3Ded91b730125741.a
+ u.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roster/record/51136
+ &apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&ius=deputy&utm_s
+ ource=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20260123T153000
+DTEND;TZID=Australia/Melbourne:20260123T233000
+LOCATION;LANGUAGE=en:525 McClelland Dr\, Frankston VIC 3199\n
+SUMMARY;LANGUAGE=en:[PPH] Reg/CMO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Reg/CMO starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:DEP-0bf04ea5276131f51d3259e724196f9a-51144
+DTSTAMP:20251117T224702Z
+COMMENT:
+CREATED:20250708T201515Z
+DESCRIPTION;LANGUAGE=en:Breaks: \n\nOpen in Deputy: https://m.dpty.me/?link
+ =https://once.deputy.com/my/shift/51144?deputy_business%3Ded91b730125741.a
+ u.deputy.com&ofl=https://ed91b730125741.au.deputy.com/#roster/record/51144
+ &apn=com.deputy.android&ibi=com.deputy.prod&isi=477070330&ius=deputy&utm_s
+ ource=deputy_deeplink_calendar
+DTSTART;TZID=Australia/Melbourne:20260124T153000
+DTEND;TZID=Australia/Melbourne:20260124T233000
+LOCATION;LANGUAGE=en:525 McClelland Dr\, Frankston VIC 3199\n
+SUMMARY;LANGUAGE=en:[PPH] Reg/CMO
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION;LANGUAGE=en:Your shift Reg/CMO starts in 1 hour
+REPEAT:0
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

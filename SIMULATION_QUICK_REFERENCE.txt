@@ -1,0 +1,65 @@
+================================================================================
+SIMULATION APPOINTMENT BUFFERS - QUICK REFERENCE
+================================================================================
+
+FEATURE: Automatic 90-minute buffers for "Sim" or "Simulation" appointments
+
+QUICK START:
+1. Add simulation appointment to Google Calendar
+2. Include "Sim" or "Simulation" in the title
+3. Run: python main.py
+4. Buffers applied automatically ✓
+
+EXAMPLE TITLES THAT WORK:
+✓ "Sim - Trauma"
+✓ "Simulation Practice"
+✓ "AM Sim: Airway Management"
+✓ "Morning Simulation"
+✓ "Clinical Sim OSCE"
+
+HOW IT BLOCKS TIME:
+Event: "Sim - Trauma" from 14:00-16:00
+Result: 12:30-17:30 blocked (5 hours total)
+  → 12:30-14:00 = travel/prep (90 min pre-buffer)
+  → 14:00-16:00 = appointment (2 hours)
+  → 16:00-17:30 = travel home (90 min post-buffer)
+
+CONFIGURATION (config.py):
+- SIMULATION_KEYWORDS = ["Sim", "Simulation"]
+- SIMULATION_BUFFER_MINUTES = 90
+
+TO CHANGE BUFFER TIME:
+1. Edit config.py
+2. Change: SIMULATION_BUFFER_MINUTES = 120  (for 2 hours)
+3. Run scheduler again
+
+TO ADD MORE KEYWORDS:
+1. Edit config.py
+2. Change: SIMULATION_KEYWORDS = ["Sim", "Simulation", "Practice"]
+3. Run scheduler again
+
+FILES MODIFIED:
+- config.py (added constants & detection function)
+- availability.py (applies buffers)
+- test_logic.py (includes 5 new tests)
+
+TEST VERIFICATION:
+✓ Simulation detection: PASS
+✓ Buffer application: PASS
+✓ Availability calculation: PASS
+✓ Main scheduler integration: PASS
+
+NOTES:
+- Same buffer mechanism as work shifts
+- Integrates with existing fatigue rules
+- All-day events ignored (no travel needed)
+- Case-insensitive keyword matching
+
+DOCUMENTATION:
+- SIMULATION_APPOINTMENT_BUFFERS.md (user guide)
+- IMPLEMENTATION_NOTES_SIMULATION_BUFFERS.md (technical details)
+- SIMULATION_BUFFERS_SUMMARY.md (comprehensive overview)
+
+================================================================================
+
+

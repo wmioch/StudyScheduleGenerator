@@ -1,0 +1,46 @@
+======================================================================
+Traceback (most recent call last):
+ACEM Fellowship Study Timetable Generator
+======================================================================
+
+Planning window: 2025-11-18 to 2026-02-07
+
+STEP 1: Loading calendars and rosters...
+----------------------------------------------------------------------
+Fetching from Google Calendar...
+  - Fetching primary calendar...
+    Found 49 events
+  - Fetching Amanda Farmer calendar...
+    Found 34 events
+Fetching from Deputy roster (deputy.ics)...
+  Found 17 shifts
+
+Total events loaded: 100
+
+STEP 2: Loading study content...
+----------------------------------------------------------------------
+Loading study content...
+  - Parsing ACEM study guide...
+    Loaded 1143 learning objectives
+  - Parsing ACE videos...
+    Loaded 0 topic sections
+
+STEP 3: Building availability map...
+----------------------------------------------------------------------
+Building availability map...
+
+
+ERROR: module 'config' has no attribute 'get_phase'
+  File "D:\Projects\StudyScheduleGenerator\main.py", line 142, in main
+    availability = avail_module.build_availability_map(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\StudyScheduleGenerator\availability.py", line 307, in build_availability_map
+    availability = classify_days(start_date, end_date, events)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\StudyScheduleGenerator\availability.py", line 56, in classify_days
+    day_avail = DayAvailability(current)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects\StudyScheduleGenerator\availability.py", line 21, in __init__
+    self.phase = config.get_phase(date)
+                 ^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'get_phase'
